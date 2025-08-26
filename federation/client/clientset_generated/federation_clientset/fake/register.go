@@ -40,7 +40,7 @@ var groupFactoryRegistry = make(announced.APIGroupFactoryRegistry)
 
 func init() {
 	v1.AddToGroupVersion(scheme, schema.GroupVersion{Version: "v1"})
-	Install(groupFactoryRegistry, registry, scheme)
+	Install(groupFactoryRegistry, registry, scheme) // 注册API组
 }
 
 // Install registers the API group and adds types to a scheme
