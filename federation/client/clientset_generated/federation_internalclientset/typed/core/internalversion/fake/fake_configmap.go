@@ -33,6 +33,7 @@ type FakeConfigMaps struct {
 }
 
 var configmapsResource = schema.GroupVersionResource{Group: "", Version: "", Resource: "configmaps"}
+aaaaaaaa
 
 func (c *FakeConfigMaps) Create(configMap *api.ConfigMap) (result *api.ConfigMap, err error) {
 	obj, err := c.Fake.
